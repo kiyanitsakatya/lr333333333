@@ -1,0 +1,40 @@
+2025-10-28 23:00:46,433 INFO Swapped 5 and 2 by bubble sort
+2025-10-28 23:00:46,433 INFO Swapped 5 and 1 by bubble sort
+2025-10-28 23:00:46,433 INFO Swapped 8 and 4 by bubble sort
+2025-10-28 23:00:46,433 INFO Swapped 2 and 1 by bubble sort
+2025-10-28 23:00:46,433 INFO Swapped 5 and 4 by bubble sort
+2025-10-28 23:00:46,433 INFO Swapped 1 and 1 by selection sort
+2025-10-28 23:00:46,433 INFO Swapped 2 and 2 by selection sort
+2025-10-28 23:00:46,433 INFO Swapped 4 and 4 by selection sort
+2025-10-28 23:00:46,433 INFO Swapped 5 and 5 by selection sort
+2025-10-28 23:00:46,433 INFO Swapped 8 and 8 by selection sort
+2025-10-28 23:00:46,433 INFO Inserted 2 by insertion sort
+2025-10-28 23:00:46,433 INFO Inserted 4 by insertion sort
+2025-10-28 23:00:46,433 INFO Inserted 5 by insertion sort
+2025-10-28 23:00:46,433 INFO Inserted 8 by insertion sort
+2025-10-28 23:00:46,433 INFO Swapped 8 and 2 by heapify
+2025-10-28 23:00:46,433 INFO Swapped 8 and 1 by heapify
+2025-10-28 23:00:46,433 INFO Swapped 5 and 1 by heapify
+2025-10-28 23:00:46,433 INFO Swapped 5 and 2 by heapify
+2025-10-28 23:00:46,433 INFO Swapped 4 and 1 by heapify
+2025-10-28 23:00:46,433 INFO Swapped 2 and 1 by heapify
+2025-10-28 23:00:46,433 INFO Merged lists by merge
+2025-10-28 23:00:46,433 INFO Added 1 to list by merge
+2025-10-28 23:00:46,433 INFO Added 2 to list by merge
+2025-10-28 23:00:46,433 INFO Merged lists by merge
+2025-10-28 23:00:46,433 INFO Added 5 to list by merge
+2025-10-28 23:00:46,433 INFO Added 8 to list by merge
+2025-10-28 23:00:46,433 INFO Merged lists by merge
+2025-10-28 23:00:46,433 INFO Added 4 to list by merge
+2025-10-28 23:00:46,433 INFO Added 5 to list by merge
+2025-10-28 23:00:46,433 INFO Added 8 to list by merge
+2025-10-28 23:00:46,433 INFO Merged lists by merge
+2025-10-28 23:00:46,433 INFO Added 1 to list by merge
+2025-10-28 23:00:46,433 INFO Added 2 to list by merge
+2025-10-28 23:00:46,433 INFO Added 4 to list by merge
+2025-10-28 23:00:46,433 INFO Added 5 to list by merge
+2025-10-28 23:00:46,433 INFO Added 8 to list by merge
+2025-10-28 23:00:46,433 INFO Splitting lists by partition
+2025-10-28 23:00:46,433 INFO Splitting lists by partition
+2025-10-28 23:00:46,433 INFO Splitting lists by partition
+2025-10-28 23:00:46,433 INFO Splitting lists by partition
